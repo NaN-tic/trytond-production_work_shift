@@ -137,3 +137,19 @@ msgstr "Crear registro de turno"
 msgctxt "model:production.work.shift.record.create.start,name:"
 msgid "Create Work Shift Record"
 msgstr "Crear registro de turno"
+
+msgctxt "model:production.work.shift.record,string:"
+msgid "Production Work Shift Record"
+msgstr "Registro de turno de trabajo"
+
+msgctxt "model:production.work.shift.record.create.start,string:"
+msgid "Production Work Shift Record Create Start"
+msgstr "Inicio de la creación del registro de turno de trabajo"
+
+msgctxt "wizard_button:production.work.shift.record.create,start,create_:"
+msgid "Create"
+msgstr "Crear"
+
+msgctxt "wizard_button:production.work.shift.record.create,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
