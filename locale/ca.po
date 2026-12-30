@@ -137,3 +137,19 @@ msgstr "Crear registre de torn"
 msgctxt "model:production.work.shift.record.create.start,name:"
 msgid "Create Work Shift Record"
 msgstr "Crear registre de torn"
+
+msgctxt "model:production.work.shift.record,string:"
+msgid "Production Work Shift Record"
+msgstr "Registre de torn de treball"
+
+msgctxt "model:production.work.shift.record.create.start,string:"
+msgid "Production Work Shift Record Create Start"
+msgstr "Inici de la creació del registre de torn de treball"
+
+msgctxt "wizard_button:production.work.shift.record.create,start,create_:"
+msgid "Create"
+msgstr "Crea"
+
+msgctxt "wizard_button:production.work.shift.record.create,start,end:"
+msgid "Cancel"
+msgstr "Cancel·la"
